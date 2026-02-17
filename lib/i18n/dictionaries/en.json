@@ -1,0 +1,442 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "close": "Close",
+    "confirm": "Confirm",
+    "retry": "Retry",
+    "yes": "Yes",
+    "no": "No",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full Name",
+    "signInPrompt": "Sign in to your account",
+    "signUpPrompt": "Create a new account",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signInWithEmail": "Sign in with email",
+    "signUpWithEmail": "Sign up with email",
+    "invalidCredentials": "Invalid email or password",
+    "emailRequired": "Email is required",
+    "passwordRequired": "Password is required"
+  },
+  "onboarding": {
+    "welcome": "Welcome to Relatify",
+    "getStarted": "Let's get started",
+    "step1Title": "Your Information",
+    "step2Title": "Company Information",
+    "step3Title": "Pipeline Setup",
+    "step1Description": "Tell us about yourself",
+    "step2Description": "Set up your company",
+    "step3Description": "Create your first pipeline",
+    "fullName": "Full Name",
+    "timezone": "Timezone",
+    "companyName": "Company Name",
+    "companySlug": "Company URL",
+    "slugAvailable": "Available",
+    "slugTaken": "Already taken",
+    "pipelineName": "Pipeline Name",
+    "defaultPipeline": "Sales Pipeline",
+    "next": "Next",
+    "previous": "Previous",
+    "finish": "Finish Setup",
+    "completing": "Completing setup..."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "leads": "Leads",
+    "accounts": "Accounts",
+    "contacts": "Contacts",
+    "deals": "Deals",
+    "pipeline": "Pipeline",
+    "activities": "Activities",
+    "reports": "Reports",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "overdueActivities": "Overdue Activities",
+    "nothingOverdue": "Nothing overdue",
+    "viewAllOverdue": "View all overdue activities",
+    "kpis": {
+      "totalPipelineValue": "Total Pipeline Value",
+      "dealsClosingThisMonth": "Deals Closing This Month",
+      "overdueActivities": "Overdue Activities",
+      "leadConversionRate30d": "Lead Conversion Rate (30d)",
+      "winRate30d": "Win Rate (30d)",
+      "asOf": "As of"
+    }
+  },
+  "leads": {
+    "title": "Leads",
+    "createLead": "Create Lead",
+    "editLead": "Edit Lead",
+    "deleteLead": "Delete Lead",
+    "convertLead": "Convert Lead",
+    "leadDetails": "Lead Details",
+    "noLeads": "No leads found",
+    "noLeadsDescription": "Get started by creating your first lead",
+    "searchPlaceholder": "Search leads by name, email, or company...",
+    "deleteConfirm": "Are you sure you want to delete this lead?",
+    "deleteSuccess": "Lead deleted successfully",
+    "createSuccess": "Lead created successfully",
+    "updateSuccess": "Lead updated successfully",
+    "convertSuccess": "Lead converted successfully",
+    "deleteForbidden": "Only admins can delete leads",
+    "errorLoading": "Failed to load leads",
+    "actions": "Actions",
+    "convertAvailablePhase2": "Lead conversion will be available in Phase 2",
+    "fields": {
+      "name": "Name",
+      "companyName": "Company Name",
+      "email": "Email",
+      "phone": "Phone",
+      "source": "Source",
+      "status": "Status",
+      "owner": "Owner",
+      "notes": "Notes",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At"
+    },
+    "sources": {
+      "website": "Website",
+      "referral": "Referral",
+      "social_media": "Social Media",
+      "cold_call": "Cold Call",
+      "event": "Event",
+      "advertising": "Advertising",
+      "other": "Other"
+    },
+    "statuses": {
+      "new": "New",
+      "contacted": "Contacted",
+      "qualified": "Qualified",
+      "unqualified": "Unqualified",
+      "converted": "Converted"
+    },
+    "filters": {
+      "all": "All Leads",
+      "allSources": "All Sources",
+      "allOwners": "All Owners",
+      "byStatus": "Filter by Status",
+      "bySource": "Filter by Source",
+      "byOwner": "Filter by Owner"
+    },
+    "pagination": {
+      "page": "Page",
+      "of": "of",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "timeline": {
+      "title": "Timeline",
+      "phase4Placeholder": "Timeline will be available in Phase 4"
+    }
+  },
+  "accounts": {
+    "title": "Accounts",
+    "createAccount": "Create Account",
+    "editAccount": "Edit Account",
+    "deleteAccount": "Delete Account",
+    "accountDetails": "Account Details",
+    "noAccounts": "No accounts found",
+    "noAccountsDescription": "Get started by creating your first account",
+    "searchPlaceholder": "Search accounts by name or domain...",
+    "deleteConfirm": "Are you sure you want to delete this account?",
+    "deleteSuccess": "Account deleted successfully",
+    "createSuccess": "Account created successfully",
+    "updateSuccess": "Account updated successfully",
+    "errorLoading": "Failed to load accounts",
+    "actions": "Actions",
+    "fields": {
+      "name": "Name",
+      "domain": "Domain",
+      "industry": "Industry",
+      "segment": "Segment",
+      "country": "Country"
+    },
+    "pagination": {
+      "page": "Page",
+      "of": "of",
+      "previous": "Previous",
+      "next": "Next"
+    }
+  },
+  "contacts": {
+    "title": "Contacts",
+    "createContact": "Create Contact",
+    "editContact": "Edit Contact",
+    "deleteContact": "Delete Contact",
+    "contactDetails": "Contact Details",
+    "noContacts": "No contacts found",
+    "noContactsDescription": "Get started by creating your first contact",
+    "searchPlaceholder": "Search contacts by name or email...",
+    "deleteConfirm": "Are you sure you want to delete this contact?",
+    "deleteSuccess": "Contact deleted successfully",
+    "createSuccess": "Contact created successfully",
+    "updateSuccess": "Contact updated successfully",
+    "primarySetSuccess": "Primary contact updated successfully",
+    "errorLoading": "Failed to load contacts",
+    "actions": "Actions",
+    "setPrimary": "Set Primary",
+    "noAccount": "No Account",
+    "fields": {
+      "fullName": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "title": "Title",
+      "account": "Account",
+      "isPrimary": "Primary"
+    },
+    "filters": {
+      "allAccounts": "All Accounts"
+    },
+    "pagination": {
+      "page": "Page",
+      "of": "of",
+      "previous": "Previous",
+      "next": "Next"
+    }
+  },
+  "pipelines": {
+    "title": "Pipeline",
+    "createPipeline": "Create Pipeline",
+    "pipelineName": "Pipeline name",
+    "setDefault": "Set Default",
+    "addStage": "Add Stage",
+    "newStage": "New Stage",
+    "defaultPipeline": "Default pipeline"
+  },
+  "deals": {
+    "title": "Deals",
+    "createDeal": "Create Deal",
+    "editDeal": "Edit Deal",
+    "deleteDeal": "Delete Deal",
+    "dealDetails": "Deal Details",
+    "noDeals": "No deals found",
+    "noDealsDescription": "Get started by creating your first deal",
+    "searchPlaceholder": "Search deals by title...",
+    "deleteConfirm": "Are you sure you want to delete this deal?",
+    "deleteSuccess": "Deal deleted successfully",
+    "createSuccess": "Deal created successfully",
+    "updateSuccess": "Deal updated successfully",
+    "markWon": "Mark Won",
+    "markLost": "Mark Lost",
+    "markWonSuccess": "Deal marked as won",
+    "markLostSuccess": "Deal marked as lost",
+    "actions": "Actions",
+    "items": "deals",
+    "noAccount": "No Account",
+    "fields": {
+      "title": "Title",
+      "account": "Account",
+      "value": "Value",
+      "currency": "Currency",
+      "pipeline": "Pipeline",
+      "stage": "Stage",
+      "expectedCloseDate": "Expected Close Date",
+      "probability": "Probability",
+      "status": "Status"
+    },
+    "statuses": {
+      "open": "Open",
+      "won": "Won",
+      "lost": "Lost"
+    },
+    "pagination": {
+      "page": "Page",
+      "of": "of",
+      "previous": "Previous",
+      "next": "Next"
+    }
+  },
+  "currencies": {
+    "USD": "USD",
+    "EUR": "EUR",
+    "GBP": "GBP",
+    "TRY": "TRY"
+  },
+  "activities": {
+    "title": "Activities",
+    "createActivity": "Create Activity",
+    "editActivity": "Edit Activity",
+    "deleteActivity": "Delete Activity",
+    "deleteConfirm": "Are you sure you want to delete this activity?",
+    "createSuccess": "Activity created successfully",
+    "updateSuccess": "Activity updated successfully",
+    "deleteSuccess": "Activity deleted successfully",
+    "completeSuccess": "Activity completed successfully",
+    "searchPlaceholder": "Search activities by subject...",
+    "noActivities": "No activities found",
+    "noActivitiesDescription": "Create your first activity to start tracking follow-ups",
+    "actions": "Actions",
+    "unassigned": "Unassigned",
+    "noRelated": "No Related Entity",
+    "fields": {
+      "type": "Type",
+      "subject": "Subject",
+      "description": "Description",
+      "relatedType": "Related Type",
+      "related": "Related Entity",
+      "assignedTo": "Assigned To",
+      "dueAt": "Due Date",
+      "status": "Status"
+    },
+    "types": {
+      "call": "Call",
+      "email": "Email",
+      "meeting": "Meeting",
+      "task": "Task",
+      "note": "Note"
+    },
+    "relatedTypes": {
+      "lead": "Lead",
+      "account": "Account",
+      "contact": "Contact",
+      "deal": "Deal"
+    },
+    "statuses": {
+      "pending": "Pending",
+      "completed": "Completed",
+      "overdue": "Overdue"
+    },
+    "filters": {
+      "allTypes": "All Types",
+      "allStatuses": "All Statuses",
+      "overdueOnly": "Overdue Only"
+    },
+    "pagination": {
+      "page": "Page",
+      "of": "of",
+      "previous": "Previous",
+      "next": "Next"
+    }
+  },
+  "notes": {
+    "add": "Add Note",
+    "addNote": "Write a note...",
+    "createSuccess": "Note added successfully"
+  },
+  "timeline": {
+    "title": "Timeline",
+    "empty": "No timeline events yet",
+    "noteAdded": "Note added"
+  },
+  "activityLogs": {
+    "eventTypes": {
+      "lead_converted": "Lead converted",
+      "deal_stage_changed": "Deal stage changed",
+      "deal_won": "Deal marked as won",
+      "deal_lost": "Deal marked as lost",
+      "activity_completed": "Activity completed",
+      "note_added": "Note added"
+    }
+  },
+  "reports": {
+    "title": "Reports",
+    "allPipelines": "All Pipelines",
+    "pipelineByStage": "Pipeline by Stage",
+    "ownerPerformance": "Owner Performance",
+    "wonLostTrend": "Won/Lost Trend",
+    "leadConversionRate": "Lead Conversion Rate",
+    "expectedCloseDeals": "Deals by Expected Close",
+    "wonDealsCount": "Won deals count",
+    "inSelectedRange": "In selected range",
+    "owner": "Owner",
+    "won": "Won",
+    "lost": "Lost",
+    "winRate": "Win Rate",
+    "avgDaysToClose": "Avg Days to Close",
+    "noExpectedCloseDeals": "No deals with expected close in this range",
+    "asOf": "As of",
+    "ranges": {
+      "last7": "Last 7 days",
+      "last30": "Last 30 days",
+      "last90": "Last 90 days"
+    },
+    "groupBy": {
+      "week": "Weekly",
+      "month": "Monthly"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your company, team, profile, and pipelines",
+    "adminOnly": "Only admins can update this section",
+    "saved": "Settings saved",
+    "tabs": {
+      "company": "Company",
+      "team": "Team",
+      "profile": "Profile",
+      "pipelines": "Pipelines"
+    },
+    "descriptions": {
+      "company": "Update company identity and defaults",
+      "team": "Manage members, roles, and invites",
+      "profile": "Update your personal preferences",
+      "pipelines": "Manage pipelines, stages, and defaults"
+    },
+    "company": {
+      "name": "Company Name",
+      "slug": "Company Slug",
+      "defaultCurrency": "Default Currency",
+      "timezone": "Timezone"
+    }
+  },
+  "team": {
+    "members": "Members",
+    "inviteMember": "Invite Member",
+    "invite": "Invite",
+    "inviteSuccess": "Invite created",
+    "roleUpdated": "Role updated",
+    "memberRemoved": "Member removed",
+    "emailPlaceholder": "name@company.com",
+    "pendingInvites": "Pending Invites",
+    "noPendingInvites": "No pending invites",
+    "roles": {
+      "admin": "Admin",
+      "member": "Member"
+    }
+  },
+  "profile": {
+    "fullName": "Full Name",
+    "email": "Email",
+    "timezone": "Timezone",
+    "locale": "Language",
+    "localeUpdated": "Language updated"
+  },
+  "search": {
+    "title": "Global Search",
+    "description": "Search leads, accounts, contacts, and deals",
+    "placeholder": "Search...",
+    "inputPlaceholder": "Type at least 2 characters",
+    "empty": "No results found",
+    "types": {
+      "lead": "Lead",
+      "account": "Account",
+      "contact": "Contact",
+      "deal": "Deal"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAllRead": "Mark all read",
+    "empty": "No notifications yet"
+  }
+}

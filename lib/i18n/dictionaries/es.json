@@ -1,0 +1,442 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "retry": "Reintentar",
+    "yes": "Sí",
+    "no": "No",
+    "required": "Requerido",
+    "optional": "Opcional"
+  },
+  "auth": {
+    "login": "Iniciar sesión",
+    "signup": "Registrarse",
+    "logout": "Cerrar sesión",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "fullName": "Nombre completo",
+    "signInPrompt": "Inicia sesión en tu cuenta",
+    "signUpPrompt": "Crea una nueva cuenta",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "noAccount": "¿No tienes una cuenta?",
+    "hasAccount": "¿Ya tienes una cuenta?",
+    "signInWithEmail": "Iniciar sesión con correo",
+    "signUpWithEmail": "Registrarse con correo",
+    "invalidCredentials": "Correo o contraseña inválidos",
+    "emailRequired": "El correo es requerido",
+    "passwordRequired": "La contraseña es requerida"
+  },
+  "onboarding": {
+    "welcome": "Bienvenido a Relatify",
+    "getStarted": "Empecemos",
+    "step1Title": "Tu información",
+    "step2Title": "Información de la empresa",
+    "step3Title": "Configuración de Pipeline",
+    "step1Description": "Cuéntanos sobre ti",
+    "step2Description": "Configura tu empresa",
+    "step3Description": "Crea tu primer pipeline",
+    "fullName": "Nombre completo",
+    "timezone": "Zona horaria",
+    "companyName": "Nombre de la empresa",
+    "companySlug": "URL de la empresa",
+    "slugAvailable": "Disponible",
+    "slugTaken": "Ya está en uso",
+    "pipelineName": "Nombre del pipeline",
+    "defaultPipeline": "Pipeline de ventas",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "finish": "Finalizar configuración",
+    "completing": "Completando configuración..."
+  },
+  "nav": {
+    "dashboard": "Panel",
+    "leads": "Prospectos",
+    "accounts": "Cuentas",
+    "contacts": "Contactos",
+    "deals": "Negocios",
+    "pipeline": "Pipeline",
+    "activities": "Actividades",
+    "reports": "Informes",
+    "settings": "Configuración"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "welcome": "Bienvenido de nuevo",
+    "overdueActivities": "Actividades vencidas",
+    "nothingOverdue": "Nada vencido",
+    "viewAllOverdue": "Ver todas las actividades vencidas",
+    "kpis": {
+      "totalPipelineValue": "Valor Total del Pipeline",
+      "dealsClosingThisMonth": "Negocios que cierran este mes",
+      "overdueActivities": "Actividades vencidas",
+      "leadConversionRate30d": "Tasa de conversión de prospectos (30d)",
+      "winRate30d": "Tasa de cierre ganado (30d)",
+      "asOf": "Actualizado"
+    }
+  },
+  "leads": {
+    "title": "Prospectos",
+    "createLead": "Crear Prospecto",
+    "editLead": "Editar Prospecto",
+    "deleteLead": "Eliminar Prospecto",
+    "convertLead": "Convertir Prospecto",
+    "leadDetails": "Detalles del Prospecto",
+    "noLeads": "No se encontraron prospectos",
+    "noLeadsDescription": "Comience creando su primer prospecto",
+    "searchPlaceholder": "Buscar prospectos por nombre, correo o empresa...",
+    "deleteConfirm": "¿Está seguro de que desea eliminar este prospecto?",
+    "deleteSuccess": "Prospecto eliminado exitosamente",
+    "createSuccess": "Prospecto creado exitosamente",
+    "updateSuccess": "Prospecto actualizado exitosamente",
+    "convertSuccess": "Prospecto convertido exitosamente",
+    "deleteForbidden": "Solo los administradores pueden eliminar prospectos",
+    "errorLoading": "No se pudieron cargar los prospectos",
+    "actions": "Acciones",
+    "convertAvailablePhase2": "La conversión de prospectos estará disponible en la Fase 2",
+    "fields": {
+      "name": "Nombre",
+      "companyName": "Nombre de la Empresa",
+      "email": "Correo Electrónico",
+      "phone": "Teléfono",
+      "source": "Fuente",
+      "status": "Estado",
+      "owner": "Propietario",
+      "notes": "Notas",
+      "createdAt": "Creado el",
+      "updatedAt": "Actualizado el"
+    },
+    "sources": {
+      "website": "Sitio Web",
+      "referral": "Referencia",
+      "social_media": "Redes Sociales",
+      "cold_call": "Llamada en Frío",
+      "event": "Evento",
+      "advertising": "Publicidad",
+      "other": "Otro"
+    },
+    "statuses": {
+      "new": "Nuevo",
+      "contacted": "Contactado",
+      "qualified": "Calificado",
+      "unqualified": "No Calificado",
+      "converted": "Convertido"
+    },
+    "filters": {
+      "all": "Todos los Prospectos",
+      "allSources": "Todas las Fuentes",
+      "allOwners": "Todos los Propietarios",
+      "byStatus": "Filtrar por Estado",
+      "bySource": "Filtrar por Fuente",
+      "byOwner": "Filtrar por Propietario"
+    },
+    "pagination": {
+      "page": "Página",
+      "of": "de",
+      "previous": "Anterior",
+      "next": "Siguiente"
+    },
+    "timeline": {
+      "title": "Línea de Tiempo",
+      "phase4Placeholder": "La línea de tiempo estará disponible en la Fase 4"
+    }
+  },
+  "accounts": {
+    "title": "Cuentas",
+    "createAccount": "Crear Cuenta",
+    "editAccount": "Editar Cuenta",
+    "deleteAccount": "Eliminar Cuenta",
+    "accountDetails": "Detalles de la Cuenta",
+    "noAccounts": "No se encontraron cuentas",
+    "noAccountsDescription": "Comience creando su primera cuenta",
+    "searchPlaceholder": "Buscar cuentas por nombre o dominio...",
+    "deleteConfirm": "¿Está seguro de que desea eliminar esta cuenta?",
+    "deleteSuccess": "Cuenta eliminada exitosamente",
+    "createSuccess": "Cuenta creada exitosamente",
+    "updateSuccess": "Cuenta actualizada exitosamente",
+    "errorLoading": "No se pudieron cargar las cuentas",
+    "actions": "Acciones",
+    "fields": {
+      "name": "Nombre",
+      "domain": "Dominio",
+      "industry": "Industria",
+      "segment": "Segmento",
+      "country": "País"
+    },
+    "pagination": {
+      "page": "Página",
+      "of": "de",
+      "previous": "Anterior",
+      "next": "Siguiente"
+    }
+  },
+  "contacts": {
+    "title": "Contactos",
+    "createContact": "Crear Contacto",
+    "editContact": "Editar Contacto",
+    "deleteContact": "Eliminar Contacto",
+    "contactDetails": "Detalles del Contacto",
+    "noContacts": "No se encontraron contactos",
+    "noContactsDescription": "Comience creando su primer contacto",
+    "searchPlaceholder": "Buscar contactos por nombre o correo...",
+    "deleteConfirm": "¿Está seguro de que desea eliminar este contacto?",
+    "deleteSuccess": "Contacto eliminado exitosamente",
+    "createSuccess": "Contacto creado exitosamente",
+    "updateSuccess": "Contacto actualizado exitosamente",
+    "primarySetSuccess": "Contacto principal actualizado exitosamente",
+    "errorLoading": "No se pudieron cargar los contactos",
+    "actions": "Acciones",
+    "setPrimary": "Marcar como Principal",
+    "noAccount": "Sin Cuenta",
+    "fields": {
+      "fullName": "Nombre Completo",
+      "email": "Correo Electrónico",
+      "phone": "Teléfono",
+      "title": "Cargo",
+      "account": "Cuenta",
+      "isPrimary": "Principal"
+    },
+    "filters": {
+      "allAccounts": "Todas las Cuentas"
+    },
+    "pagination": {
+      "page": "Página",
+      "of": "de",
+      "previous": "Anterior",
+      "next": "Siguiente"
+    }
+  },
+  "pipelines": {
+    "title": "Pipeline",
+    "createPipeline": "Crear pipeline",
+    "pipelineName": "Nombre del pipeline",
+    "setDefault": "Definir por defecto",
+    "addStage": "Agregar etapa",
+    "newStage": "Nueva etapa",
+    "defaultPipeline": "Pipeline por defecto"
+  },
+  "deals": {
+    "title": "Negocios",
+    "createDeal": "Crear Negocio",
+    "editDeal": "Editar Negocio",
+    "deleteDeal": "Eliminar Negocio",
+    "dealDetails": "Detalles del Negocio",
+    "noDeals": "No se encontraron negocios",
+    "noDealsDescription": "Comience creando su primer negocio",
+    "searchPlaceholder": "Buscar negocios por título...",
+    "deleteConfirm": "¿Está seguro de que desea eliminar este negocio?",
+    "deleteSuccess": "Negocio eliminado exitosamente",
+    "createSuccess": "Negocio creado exitosamente",
+    "updateSuccess": "Negocio actualizado exitosamente",
+    "markWon": "Marcar como Ganado",
+    "markLost": "Marcar como Perdido",
+    "markWonSuccess": "Negocio marcado como ganado",
+    "markLostSuccess": "Negocio marcado como perdido",
+    "actions": "Acciones",
+    "items": "negocios",
+    "noAccount": "Sin Cuenta",
+    "fields": {
+      "title": "Título",
+      "account": "Cuenta",
+      "value": "Valor",
+      "currency": "Moneda",
+      "pipeline": "Pipeline",
+      "stage": "Etapa",
+      "expectedCloseDate": "Fecha Estimada de Cierre",
+      "probability": "Probabilidad",
+      "status": "Estado"
+    },
+    "statuses": {
+      "open": "Abierto",
+      "won": "Ganado",
+      "lost": "Perdido"
+    },
+    "pagination": {
+      "page": "Página",
+      "of": "de",
+      "previous": "Anterior",
+      "next": "Siguiente"
+    }
+  },
+  "currencies": {
+    "USD": "USD",
+    "EUR": "EUR",
+    "GBP": "GBP",
+    "TRY": "TRY"
+  },
+  "activities": {
+    "title": "Actividades",
+    "createActivity": "Crear Actividad",
+    "editActivity": "Editar Actividad",
+    "deleteActivity": "Eliminar Actividad",
+    "deleteConfirm": "¿Está seguro de que desea eliminar esta actividad?",
+    "createSuccess": "Actividad creada exitosamente",
+    "updateSuccess": "Actividad actualizada exitosamente",
+    "deleteSuccess": "Actividad eliminada exitosamente",
+    "completeSuccess": "Actividad completada exitosamente",
+    "searchPlaceholder": "Buscar actividades por asunto...",
+    "noActivities": "No se encontraron actividades",
+    "noActivitiesDescription": "Cree su primera actividad para gestionar seguimientos",
+    "actions": "Acciones",
+    "unassigned": "Sin asignar",
+    "noRelated": "Sin entidad relacionada",
+    "fields": {
+      "type": "Tipo",
+      "subject": "Asunto",
+      "description": "Descripción",
+      "relatedType": "Tipo Relacionado",
+      "related": "Entidad Relacionada",
+      "assignedTo": "Asignado a",
+      "dueAt": "Fecha de vencimiento",
+      "status": "Estado"
+    },
+    "types": {
+      "call": "Llamada",
+      "email": "Correo",
+      "meeting": "Reunión",
+      "task": "Tarea",
+      "note": "Nota"
+    },
+    "relatedTypes": {
+      "lead": "Prospecto",
+      "account": "Cuenta",
+      "contact": "Contacto",
+      "deal": "Negocio"
+    },
+    "statuses": {
+      "pending": "Pendiente",
+      "completed": "Completado",
+      "overdue": "Vencido"
+    },
+    "filters": {
+      "allTypes": "Todos los Tipos",
+      "allStatuses": "Todos los Estados",
+      "overdueOnly": "Solo Vencidas"
+    },
+    "pagination": {
+      "page": "Página",
+      "of": "de",
+      "previous": "Anterior",
+      "next": "Siguiente"
+    }
+  },
+  "notes": {
+    "add": "Agregar Nota",
+    "addNote": "Escribe una nota...",
+    "createSuccess": "Nota agregada exitosamente"
+  },
+  "timeline": {
+    "title": "Línea de Tiempo",
+    "empty": "Aún no hay eventos en la línea de tiempo",
+    "noteAdded": "Nota agregada"
+  },
+  "activityLogs": {
+    "eventTypes": {
+      "lead_converted": "Prospecto convertido",
+      "deal_stage_changed": "Etapa del negocio cambiada",
+      "deal_won": "Negocio marcado como ganado",
+      "deal_lost": "Negocio marcado como perdido",
+      "activity_completed": "Actividad completada",
+      "note_added": "Nota agregada"
+    }
+  },
+  "reports": {
+    "title": "Informes",
+    "allPipelines": "Todos los Pipelines",
+    "pipelineByStage": "Pipeline por etapa",
+    "ownerPerformance": "Rendimiento por propietario",
+    "wonLostTrend": "Tendencia Ganados/Perdidos",
+    "leadConversionRate": "Tasa de conversión de prospectos",
+    "expectedCloseDeals": "Negocios por cierre esperado",
+    "wonDealsCount": "Cantidad de negocios ganados",
+    "inSelectedRange": "En el rango seleccionado",
+    "owner": "Propietario",
+    "won": "Ganados",
+    "lost": "Perdidos",
+    "winRate": "Tasa de Éxito",
+    "avgDaysToClose": "Promedio de días para cerrar",
+    "noExpectedCloseDeals": "No hay negocios con cierre esperado en este rango",
+    "asOf": "Actualizado",
+    "ranges": {
+      "last7": "Últimos 7 días",
+      "last30": "Últimos 30 días",
+      "last90": "Últimos 90 días"
+    },
+    "groupBy": {
+      "week": "Semanal",
+      "month": "Mensual"
+    }
+  },
+  "settings": {
+    "title": "Configuracion",
+    "subtitle": "Administra empresa, equipo, perfil y pipelines",
+    "adminOnly": "Solo los administradores pueden actualizar esta seccion",
+    "saved": "Configuracion guardada",
+    "tabs": {
+      "company": "Empresa",
+      "team": "Equipo",
+      "profile": "Perfil",
+      "pipelines": "Pipelines"
+    },
+    "descriptions": {
+      "company": "Actualiza identidad y valores por defecto de la empresa",
+      "team": "Gestiona miembros, roles e invitaciones",
+      "profile": "Actualiza tus preferencias personales",
+      "pipelines": "Gestiona pipelines y etapas"
+    },
+    "company": {
+      "name": "Nombre de la empresa",
+      "slug": "Slug de la empresa",
+      "defaultCurrency": "Moneda predeterminada",
+      "timezone": "Zona horaria"
+    }
+  },
+  "team": {
+    "members": "Miembros",
+    "inviteMember": "Invitar miembro",
+    "invite": "Invitar",
+    "inviteSuccess": "Invitacion creada",
+    "roleUpdated": "Rol actualizado",
+    "memberRemoved": "Miembro eliminado",
+    "emailPlaceholder": "nombre@empresa.com",
+    "pendingInvites": "Invitaciones pendientes",
+    "noPendingInvites": "No hay invitaciones pendientes",
+    "roles": {
+      "admin": "Admin",
+      "member": "Miembro"
+    }
+  },
+  "profile": {
+    "fullName": "Nombre completo",
+    "email": "Correo",
+    "timezone": "Zona horaria",
+    "locale": "Idioma",
+    "localeUpdated": "Idioma actualizado"
+  },
+  "search": {
+    "title": "Busqueda global",
+    "description": "Busca leads, cuentas, contactos y deals",
+    "placeholder": "Buscar...",
+    "inputPlaceholder": "Escribe al menos 2 caracteres",
+    "empty": "No se encontraron resultados",
+    "types": {
+      "lead": "Lead",
+      "account": "Cuenta",
+      "contact": "Contacto",
+      "deal": "Deal"
+    }
+  },
+  "notifications": {
+    "title": "Notificaciones",
+    "markAllRead": "Marcar todo como leido",
+    "empty": "Aun no hay notificaciones"
+  }
+}

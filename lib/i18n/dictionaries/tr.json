@@ -1,0 +1,442 @@
+{
+  "common": {
+    "loading": "Yükleniyor...",
+    "error": "Bir hata oluştu",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "create": "Oluştur",
+    "search": "Ara",
+    "filter": "Filtrele",
+    "close": "Kapat",
+    "confirm": "Onayla",
+    "retry": "Tekrar Dene",
+    "yes": "Evet",
+    "no": "Hayır",
+    "required": "Zorunlu",
+    "optional": "İsteğe bağlı"
+  },
+  "auth": {
+    "login": "Giriş Yap",
+    "signup": "Kayıt Ol",
+    "logout": "Çıkış Yap",
+    "email": "E-posta",
+    "password": "Şifre",
+    "fullName": "Ad Soyad",
+    "signInPrompt": "Hesabınıza giriş yapın",
+    "signUpPrompt": "Yeni hesap oluşturun",
+    "forgotPassword": "Şifrenizi mi unuttunuz?",
+    "noAccount": "Hesabınız yok mu?",
+    "hasAccount": "Zaten hesabınız var mı?",
+    "signInWithEmail": "E-posta ile giriş yap",
+    "signUpWithEmail": "E-posta ile kayıt ol",
+    "invalidCredentials": "Geçersiz e-posta veya şifre",
+    "emailRequired": "E-posta gerekli",
+    "passwordRequired": "Şifre gerekli"
+  },
+  "onboarding": {
+    "welcome": "Relatify'a Hoş Geldiniz",
+    "getStarted": "Hadi başlayalım",
+    "step1Title": "Bilgileriniz",
+    "step2Title": "Şirket Bilgileri",
+    "step3Title": "Pipeline Kurulumu",
+    "step1Description": "Kendinizi tanıtın",
+    "step2Description": "Şirketinizi kurun",
+    "step3Description": "İlk pipeline'ınızı oluşturun",
+    "fullName": "Ad Soyad",
+    "timezone": "Saat Dilimi",
+    "companyName": "Şirket Adı",
+    "companySlug": "Şirket URL",
+    "slugAvailable": "Kullanılabilir",
+    "slugTaken": "Zaten alınmış",
+    "pipelineName": "Pipeline Adı",
+    "defaultPipeline": "Satış Pipeline",
+    "next": "İleri",
+    "previous": "Geri",
+    "finish": "Kurulumu Tamamla",
+    "completing": "Kurulum tamamlanıyor..."
+  },
+  "nav": {
+    "dashboard": "Gösterge Paneli",
+    "leads": "Potansiyeller",
+    "accounts": "Hesaplar",
+    "contacts": "Kişiler",
+    "deals": "Fırsatlar",
+    "pipeline": "Pipeline",
+    "activities": "Aktiviteler",
+    "reports": "Raporlar",
+    "settings": "Ayarlar"
+  },
+  "dashboard": {
+    "title": "Gösterge Paneli",
+    "welcome": "Tekrar hoş geldiniz",
+    "overdueActivities": "Gecikmiş Aktiviteler",
+    "nothingOverdue": "Gecikmiş aktivite yok",
+    "viewAllOverdue": "Tüm gecikmiş aktiviteleri görüntüle",
+    "kpis": {
+      "totalPipelineValue": "Toplam Pipeline Değeri",
+      "dealsClosingThisMonth": "Bu Ay Kapanacak Fırsatlar",
+      "overdueActivities": "Gecikmiş Aktiviteler",
+      "leadConversionRate30d": "Potansiyel Dönüşüm Oranı (30g)",
+      "winRate30d": "Kazanma Oranı (30g)",
+      "asOf": "Tarih"
+    }
+  },
+  "leads": {
+    "title": "Potansiyeller",
+    "createLead": "Potansiyel Oluştur",
+    "editLead": "Potansiyel Düzenle",
+    "deleteLead": "Potansiyel Sil",
+    "convertLead": "Potansiyeli Dönüştür",
+    "leadDetails": "Potansiyel Detayları",
+    "noLeads": "Potansiyel bulunamadı",
+    "noLeadsDescription": "İlk potansiyelinizi oluşturarak başlayın",
+    "searchPlaceholder": "İsim, e-posta veya şirkete göre ara...",
+    "deleteConfirm": "Bu potansiyeli silmek istediğinizden emin misiniz?",
+    "deleteSuccess": "Potansiyel başarıyla silindi",
+    "createSuccess": "Potansiyel başarıyla oluşturuldu",
+    "updateSuccess": "Potansiyel başarıyla güncellendi",
+    "convertSuccess": "Potansiyel başarıyla dönüştürüldü",
+    "deleteForbidden": "Potansiyel silme işlemini yalnızca admin yapabilir",
+    "errorLoading": "Potansiyeller yüklenemedi",
+    "actions": "Aksiyonlar",
+    "convertAvailablePhase2": "Potansiyel dönüştürme özelliği Phase 2'de aktif olacak",
+    "fields": {
+      "name": "İsim",
+      "companyName": "Şirket Adı",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "source": "Kaynak",
+      "status": "Durum",
+      "owner": "Sahip",
+      "notes": "Notlar",
+      "createdAt": "Oluşturulma Tarihi",
+      "updatedAt": "Güncellenme Tarihi"
+    },
+    "sources": {
+      "website": "Web Sitesi",
+      "referral": "Yönlendirme",
+      "social_media": "Sosyal Medya",
+      "cold_call": "Soğuk Arama",
+      "event": "Etkinlik",
+      "advertising": "Reklam",
+      "other": "Diğer"
+    },
+    "statuses": {
+      "new": "Yeni",
+      "contacted": "İletişime Geçildi",
+      "qualified": "Nitelikli",
+      "unqualified": "Niteliksiz",
+      "converted": "Dönüştürüldü"
+    },
+    "filters": {
+      "all": "Tüm Potansiyeller",
+      "allSources": "Tüm Kaynaklar",
+      "allOwners": "Tüm Sahipler",
+      "byStatus": "Duruma Göre Filtrele",
+      "bySource": "Kaynağa Göre Filtrele",
+      "byOwner": "Sahibe Göre Filtrele"
+    },
+    "pagination": {
+      "page": "Sayfa",
+      "of": "/",
+      "previous": "Önceki",
+      "next": "Sonraki"
+    },
+    "timeline": {
+      "title": "Zaman Akışı",
+      "phase4Placeholder": "Zaman akışı Phase 4'te aktif olacak"
+    }
+  },
+  "accounts": {
+    "title": "Hesaplar",
+    "createAccount": "Hesap Oluştur",
+    "editAccount": "Hesap Düzenle",
+    "deleteAccount": "Hesap Sil",
+    "accountDetails": "Hesap Detayları",
+    "noAccounts": "Hesap bulunamadı",
+    "noAccountsDescription": "İlk hesabınızı oluşturarak başlayın",
+    "searchPlaceholder": "Hesapları isim veya domaine göre ara...",
+    "deleteConfirm": "Bu hesabı silmek istediğinizden emin misiniz?",
+    "deleteSuccess": "Hesap başarıyla silindi",
+    "createSuccess": "Hesap başarıyla oluşturuldu",
+    "updateSuccess": "Hesap başarıyla güncellendi",
+    "errorLoading": "Hesaplar yüklenemedi",
+    "actions": "Aksiyonlar",
+    "fields": {
+      "name": "Ad",
+      "domain": "Domain",
+      "industry": "Sektör",
+      "segment": "Segment",
+      "country": "Ülke"
+    },
+    "pagination": {
+      "page": "Sayfa",
+      "of": "/",
+      "previous": "Önceki",
+      "next": "Sonraki"
+    }
+  },
+  "contacts": {
+    "title": "Kişiler",
+    "createContact": "Kişi Oluştur",
+    "editContact": "Kişi Düzenle",
+    "deleteContact": "Kişi Sil",
+    "contactDetails": "Kişi Detayları",
+    "noContacts": "Kişi bulunamadı",
+    "noContactsDescription": "İlk kişinizi oluşturarak başlayın",
+    "searchPlaceholder": "Kişileri isim veya e-postaya göre ara...",
+    "deleteConfirm": "Bu kişiyi silmek istediğinizden emin misiniz?",
+    "deleteSuccess": "Kişi başarıyla silindi",
+    "createSuccess": "Kişi başarıyla oluşturuldu",
+    "updateSuccess": "Kişi başarıyla güncellendi",
+    "primarySetSuccess": "Birincil kişi başarıyla güncellendi",
+    "errorLoading": "Kişiler yüklenemedi",
+    "actions": "Aksiyonlar",
+    "setPrimary": "Birincil Yap",
+    "noAccount": "Hesap Yok",
+    "fields": {
+      "fullName": "Ad Soyad",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "title": "Ünvan",
+      "account": "Hesap",
+      "isPrimary": "Birincil"
+    },
+    "filters": {
+      "allAccounts": "Tüm Hesaplar"
+    },
+    "pagination": {
+      "page": "Sayfa",
+      "of": "/",
+      "previous": "Önceki",
+      "next": "Sonraki"
+    }
+  },
+  "pipelines": {
+    "title": "Pipeline",
+    "createPipeline": "Pipeline Olustur",
+    "pipelineName": "Pipeline adi",
+    "setDefault": "Varsayilan Yap",
+    "addStage": "Asama Ekle",
+    "newStage": "Yeni Asama",
+    "defaultPipeline": "Varsayilan pipeline"
+  },
+  "deals": {
+    "title": "Fırsatlar",
+    "createDeal": "Fırsat Oluştur",
+    "editDeal": "Fırsat Düzenle",
+    "deleteDeal": "Fırsat Sil",
+    "dealDetails": "Fırsat Detayları",
+    "noDeals": "Fırsat bulunamadı",
+    "noDealsDescription": "İlk fırsatınızı oluşturarak başlayın",
+    "searchPlaceholder": "Fırsatları başlığa göre ara...",
+    "deleteConfirm": "Bu fırsatı silmek istediğinizden emin misiniz?",
+    "deleteSuccess": "Fırsat başarıyla silindi",
+    "createSuccess": "Fırsat başarıyla oluşturuldu",
+    "updateSuccess": "Fırsat başarıyla güncellendi",
+    "markWon": "Kazanıldı Olarak İşaretle",
+    "markLost": "Kaybedildi Olarak İşaretle",
+    "markWonSuccess": "Fırsat kazanıldı olarak işaretlendi",
+    "markLostSuccess": "Fırsat kaybedildi olarak işaretlendi",
+    "actions": "Aksiyonlar",
+    "items": "fırsat",
+    "noAccount": "Hesap Yok",
+    "fields": {
+      "title": "Başlık",
+      "account": "Hesap",
+      "value": "Tutar",
+      "currency": "Para Birimi",
+      "pipeline": "Pipeline",
+      "stage": "Aşama",
+      "expectedCloseDate": "Beklenen Kapanış Tarihi",
+      "probability": "Olasılık",
+      "status": "Durum"
+    },
+    "statuses": {
+      "open": "Açık",
+      "won": "Kazanıldı",
+      "lost": "Kaybedildi"
+    },
+    "pagination": {
+      "page": "Sayfa",
+      "of": "/",
+      "previous": "Önceki",
+      "next": "Sonraki"
+    }
+  },
+  "currencies": {
+    "USD": "USD",
+    "EUR": "EUR",
+    "GBP": "GBP",
+    "TRY": "TRY"
+  },
+  "activities": {
+    "title": "Aktiviteler",
+    "createActivity": "Aktivite Oluştur",
+    "editActivity": "Aktivite Düzenle",
+    "deleteActivity": "Aktivite Sil",
+    "deleteConfirm": "Bu aktiviteyi silmek istediğinizden emin misiniz?",
+    "createSuccess": "Aktivite başarıyla oluşturuldu",
+    "updateSuccess": "Aktivite başarıyla güncellendi",
+    "deleteSuccess": "Aktivite başarıyla silindi",
+    "completeSuccess": "Aktivite tamamlandı",
+    "searchPlaceholder": "Aktiviteleri konuya göre ara...",
+    "noActivities": "Aktivite bulunamadı",
+    "noActivitiesDescription": "Takipleri yönetmek için ilk aktivitenizi oluşturun",
+    "actions": "Aksiyonlar",
+    "unassigned": "Atanmamış",
+    "noRelated": "İlişkili Kayıt Yok",
+    "fields": {
+      "type": "Tür",
+      "subject": "Konu",
+      "description": "Açıklama",
+      "relatedType": "İlişki Türü",
+      "related": "İlişkili Kayıt",
+      "assignedTo": "Atanan",
+      "dueAt": "Bitiş Tarihi",
+      "status": "Durum"
+    },
+    "types": {
+      "call": "Arama",
+      "email": "E-posta",
+      "meeting": "Toplantı",
+      "task": "Görev",
+      "note": "Not"
+    },
+    "relatedTypes": {
+      "lead": "Potansiyel",
+      "account": "Hesap",
+      "contact": "Kişi",
+      "deal": "Fırsat"
+    },
+    "statuses": {
+      "pending": "Bekliyor",
+      "completed": "Tamamlandı",
+      "overdue": "Gecikmiş"
+    },
+    "filters": {
+      "allTypes": "Tüm Türler",
+      "allStatuses": "Tüm Durumlar",
+      "overdueOnly": "Sadece Gecikmişler"
+    },
+    "pagination": {
+      "page": "Sayfa",
+      "of": "/",
+      "previous": "Önceki",
+      "next": "Sonraki"
+    }
+  },
+  "notes": {
+    "add": "Not Ekle",
+    "addNote": "Bir not yazın...",
+    "createSuccess": "Not başarıyla eklendi"
+  },
+  "timeline": {
+    "title": "Zaman Akışı",
+    "empty": "Henüz zaman akışı kaydı yok",
+    "noteAdded": "Not eklendi"
+  },
+  "activityLogs": {
+    "eventTypes": {
+      "lead_converted": "Potansiyel dönüştürüldü",
+      "deal_stage_changed": "Fırsat aşaması değişti",
+      "deal_won": "Fırsat kazanıldı olarak işaretlendi",
+      "deal_lost": "Fırsat kaybedildi olarak işaretlendi",
+      "activity_completed": "Aktivite tamamlandı",
+      "note_added": "Not eklendi"
+    }
+  },
+  "reports": {
+    "title": "Raporlar",
+    "allPipelines": "Tüm Pipeline'lar",
+    "pipelineByStage": "Aşamaya Göre Pipeline",
+    "ownerPerformance": "Sahip Performansı",
+    "wonLostTrend": "Kazanılan/Kaybedilen Trend",
+    "leadConversionRate": "Potansiyel Dönüşüm Oranı",
+    "expectedCloseDeals": "Beklenen Kapanışa Göre Fırsatlar",
+    "wonDealsCount": "Kazanılan fırsat sayısı",
+    "inSelectedRange": "Seçili aralıkta",
+    "owner": "Sahip",
+    "won": "Kazanılan",
+    "lost": "Kaybedilen",
+    "winRate": "Kazanma Oranı",
+    "avgDaysToClose": "Ortalama Kapanış Süresi (gün)",
+    "noExpectedCloseDeals": "Bu aralıkta beklenen kapanış fırsatı yok",
+    "asOf": "Tarih",
+    "ranges": {
+      "last7": "Son 7 gün",
+      "last30": "Son 30 gün",
+      "last90": "Son 90 gün"
+    },
+    "groupBy": {
+      "week": "Haftalık",
+      "month": "Aylık"
+    }
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "subtitle": "Sirket, ekip, profil ve pipeline ayarlarini yonetin",
+    "adminOnly": "Bu alan sadece admin tarafindan guncellenebilir",
+    "saved": "Ayarlar kaydedildi",
+    "tabs": {
+      "company": "Sirket",
+      "team": "Ekip",
+      "profile": "Profil",
+      "pipelines": "Pipeline"
+    },
+    "descriptions": {
+      "company": "Sirket bilgilerini ve varsayilanlari guncelleyin",
+      "team": "Uyeleri, rolleri ve davetleri yonetin",
+      "profile": "Kisisel tercihlerinizi guncelleyin",
+      "pipelines": "Pipeline, asama ve varsayilanlari yonetin"
+    },
+    "company": {
+      "name": "Sirket Adi",
+      "slug": "Sirket Slug",
+      "defaultCurrency": "Varsayilan Para Birimi",
+      "timezone": "Zaman Dilimi"
+    }
+  },
+  "team": {
+    "members": "Uyeler",
+    "inviteMember": "Uye Davet Et",
+    "invite": "Davet Et",
+    "inviteSuccess": "Davet olusturuldu",
+    "roleUpdated": "Rol guncellendi",
+    "memberRemoved": "Uye kaldirildi",
+    "emailPlaceholder": "isim@sirket.com",
+    "pendingInvites": "Bekleyen Davetler",
+    "noPendingInvites": "Bekleyen davet yok",
+    "roles": {
+      "admin": "Admin",
+      "member": "Uye"
+    }
+  },
+  "profile": {
+    "fullName": "Ad Soyad",
+    "email": "E-posta",
+    "timezone": "Zaman Dilimi",
+    "locale": "Dil",
+    "localeUpdated": "Dil guncellendi"
+  },
+  "search": {
+    "title": "Global Arama",
+    "description": "Lead, account, contact ve deal ara",
+    "placeholder": "Ara...",
+    "inputPlaceholder": "En az 2 karakter yazin",
+    "empty": "Sonuc bulunamadi",
+    "types": {
+      "lead": "Lead",
+      "account": "Account",
+      "contact": "Contact",
+      "deal": "Deal"
+    }
+  },
+  "notifications": {
+    "title": "Bildirimler",
+    "markAllRead": "Hepsini okundu yap",
+    "empty": "Henuz bildirim yok"
+  }
+}
