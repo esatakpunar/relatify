@@ -2,7 +2,7 @@
 
 ## Summary
 
-Phase 0 has been successfully completed! The foundational infrastructure for Relatify CRM is now in place with full multi-tenant support, authentication, internationalization, and a complete dashboard layout.
+Phase 0 has been successfully completed! The foundational infrastructure for Dealogify CRM is now in place with full multi-tenant support, authentication, internationalization, and a complete dashboard layout.
 
 ## What Was Built
 

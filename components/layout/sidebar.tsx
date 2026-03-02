@@ -43,7 +43,7 @@ export function Sidebar({ profile, currentCompany, onNavigate, className }: Side
   const [isCollapsed, setIsCollapsed] = useState(false);
 
   useEffect(() => {
-    const saved = localStorage.getItem('relatify-sidebar-collapsed');
+    const saved = localStorage.getItem('dealogify-sidebar-collapsed');
     if (saved) {
       setIsCollapsed(saved === '1');
     }
@@ -52,7 +52,7 @@ export function Sidebar({ profile, currentCompany, onNavigate, className }: Side
   const toggleCollapse = () => {
     setIsCollapsed((prev) => {
       const next = !prev;
-      localStorage.setItem('relatify-sidebar-collapsed', next ? '1' : '0');
+      localStorage.setItem('dealogify-sidebar-collapsed', next ? '1' : '0');
       return next;
     });
   };
@@ -77,9 +77,9 @@ export function Sidebar({ profile, currentCompany, onNavigate, className }: Side
           'text-2xl font-semibold tracking-tight transition-all duration-300',
           isCollapsed ? 'w-0 overflow-hidden opacity-0' : 'w-auto opacity-100'
         )}>
-          Relatify
+          Dealogify
         </h1>
-        {isCollapsed && <span className="text-xl font-semibold">R</span>}
+        {isCollapsed && <span className="text-xl font-semibold">D</span>}
       </div>
 
       {/* Company info */}

@@ -1,4 +1,4 @@
--- Relatify Phase 7 SQL audit snippets
+-- Dealogify Phase 7 SQL audit snippets
 -- Run these in Supabase SQL editor against staging/production-like data.
 
 -- 1) Verify RLS enabled on critical tables
