@@ -26,6 +26,7 @@ export const useI18n = create<I18nStore>()(
     }),
     {
       name: 'relatify-locale',
+      skipHydration: true,
       partialize: (state) => ({ locale: state.locale }),
       onRehydrateStorage: () => (state) => {
         if (state) {

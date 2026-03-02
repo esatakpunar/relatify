@@ -52,7 +52,7 @@ export function NotificationCenter() {
   };
 
   return (
-    <div className="relative">
+    <div className="relative z-50">
       <Button variant="ghost" size="icon" onClick={() => setOpen((prev) => !prev)}>
         <Bell className="h-5 w-5" />
       </Button>
@@ -63,7 +63,7 @@ export function NotificationCenter() {
       )}
 
       {open && (
-        <div className="absolute right-0 z-40 mt-2 w-96 rounded-xl border border-border bg-white p-2 text-foreground shadow-2xl dark:bg-[hsl(var(--popover))] dark:text-[hsl(var(--popover-foreground))]">
+        <div className="absolute right-0 z-[140] mt-2 w-96 overflow-hidden rounded-xl border border-border bg-popover p-2 text-popover-foreground shadow-2xl">
           <div className="mb-2 flex items-center justify-between px-2 py-1">
             <p className="text-sm font-semibold">{t('notifications.title')}</p>
             <button
@@ -85,7 +85,11 @@ export function NotificationCenter() {
                 <button
                   key={item.id}
                   type="button"
-                  className="w-full rounded-md px-2 py-2 text-left hover:bg-muted"
+                  className={`w-full cursor-pointer rounded-lg border px-2 py-2 text-left transition-colors hover:bg-gray-100 hover:border-border dark:hover:bg-zinc-800 ${
+                    item.read_at
+                      ? 'border-transparent'
+                      : 'border-transparent bg-sky-50 dark:bg-sky-900/20'
+                  }`}
                   onClick={async () => {
                     await markRead(item.id);
                     if (item.related_type && item.related_id) {

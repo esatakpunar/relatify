@@ -64,7 +64,7 @@ export function Sidebar({ profile, currentCompany, onNavigate, className }: Side
 
   return (
     <div className={cn(
-      'flex flex-col border-r border-border/80 bg-white text-foreground transition-[width] duration-300 ease-[cubic-bezier(0.32,0.72,0,1)] dark:bg-[hsl(var(--card))]',
+      'flex flex-col border-r border-border/80 bg-card text-foreground transition-[width] duration-300 ease-[cubic-bezier(0.32,0.72,0,1)]',
       isCollapsed ? 'w-16' : 'w-64',
       className
     )}>
@@ -117,7 +117,7 @@ export function Sidebar({ profile, currentCompany, onNavigate, className }: Side
                 'flex items-center rounded-md text-sm font-medium transition-colors',
                 isCollapsed ? 'justify-center px-2 py-2.5' : 'gap-3 px-3 py-2',
                 isActive
-                  ? 'bg-primary text-primary-foreground'
+                  ? 'bg-primary/15 text-primary'
                   : 'text-muted-foreground hover:bg-accent hover:text-accent-foreground'
               )}
             >
@@ -145,7 +145,7 @@ export function Sidebar({ profile, currentCompany, onNavigate, className }: Side
             'flex items-center rounded-md text-sm font-medium transition-colors',
             isCollapsed ? 'justify-center px-2 py-2.5' : 'gap-3 px-3 py-2',
             settingsActive
-              ? 'bg-primary text-primary-foreground'
+              ? 'bg-primary/15 text-primary'
               : 'text-muted-foreground hover:bg-accent hover:text-accent-foreground'
           )}
         >

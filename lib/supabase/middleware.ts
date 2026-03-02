@@ -58,8 +58,13 @@ export async function updateSession(request: NextRequest) {
     return NextResponse.redirect(url);
   }
 
-  // Redirect authenticated users away from auth pages except onboarding
-  if (user && pathname.startsWith('/auth') && pathname !== '/auth/onboarding') {
+  // Redirect authenticated users away from auth pages except onboarding and reset-password
+  if (
+    user &&
+    pathname.startsWith('/auth') &&
+    pathname !== '/auth/onboarding' &&
+    pathname !== '/auth/reset-password'
+  ) {
     const url = request.nextUrl.clone();
     url.pathname = '/dashboard';
     return NextResponse.redirect(url);

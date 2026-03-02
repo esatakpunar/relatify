@@ -156,7 +156,7 @@ export default function OnboardingPage() {
         <div className="absolute bottom-0 right-0 h-72 w-72 rounded-full bg-secondary blur-3xl" />
       </div>
 
-      <Card className="relative mx-auto w-full max-w-3xl rounded-3xl border border-border/80 bg-white shadow-xl dark:bg-[hsl(var(--card))]">
+      <Card className="relative mx-auto w-full max-w-3xl rounded-3xl border border-border/80 bg-card shadow-xl">
         <CardHeader className="space-y-2 pb-3 pt-8">
           <p className="inline-flex w-fit items-center gap-2 rounded-full border border-border bg-muted px-3 py-1 text-xs font-medium text-muted-foreground">
             <Sparkles className="h-3.5 w-3.5" />

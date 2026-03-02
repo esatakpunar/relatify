@@ -186,7 +186,7 @@ export default function ReportsPage() {
                     <XAxis dataKey="stage" />
                     <YAxis />
                     <Tooltip />
-                    <Bar dataKey="deals" fill="hsl(var(--primary))" />
+                    <Bar dataKey="deals" fill="var(--primary)" />
                   </BarChart>
                 </ResponsiveContainer>
               </div>

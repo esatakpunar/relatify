@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/sonner';
+import { I18nHydrator } from '@/components/providers/i18n-hydrator';
 
 export const metadata: Metadata = {
   title: 'Relatify CRM',
@@ -15,6 +16,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        <I18nHydrator />
         {children}
         <Toaster position="bottom-right" closeButton={false} />
       </body>

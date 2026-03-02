@@ -18,7 +18,7 @@ const DropdownMenuContent = React.forwardRef<
       ref={ref}
       sideOffset={sideOffset}
       className={cn(
-        'z-50 min-w-[220px] overflow-hidden rounded-lg border border-border bg-white p-1 text-foreground shadow-2xl dark:bg-[hsl(var(--popover))] dark:text-[hsl(var(--popover-foreground))]',
+        'z-50 min-w-[220px] overflow-hidden rounded-lg border border-border bg-popover p-1 text-popover-foreground shadow-2xl',
         className
       )}
       {...props}

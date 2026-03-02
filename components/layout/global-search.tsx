@@ -69,18 +69,18 @@ export function GlobalSearch() {
     <>
       <Button
         variant="outline"
-        className="h-10 w-52 justify-between rounded-xl border-border bg-white text-muted-foreground shadow-sm dark:bg-[hsl(var(--background))]"
+        className="h-10 w-56 justify-between rounded-2xl border border-border/65 bg-muted/45 text-muted-foreground shadow-none transition-colors hover:border-border hover:bg-muted/65 dark:bg-muted/30 dark:hover:bg-muted/45"
         onClick={() => setOpen(true)}
       >
         <span className="flex items-center gap-2">
           <Search className="h-4 w-4" />
           {t('search.placeholder')}
         </span>
-        <span className="text-xs">{shortcutLabel}</span>
+        <span className="text-[11px] text-muted-foreground/90">{shortcutLabel}</span>
       </Button>
 
       <Dialog open={open} onOpenChange={setOpen}>
-        <DialogContent showClose={false} className="max-w-2xl overflow-hidden border-border bg-white p-0 dark:bg-[hsl(var(--background))]">
+        <DialogContent showClose={false} className="max-w-2xl overflow-hidden border-border bg-background p-0">
           <div className="border-b border-border/80 px-4 py-3">
             <div className="flex items-center gap-3">
               <Search className="h-4 w-4 text-muted-foreground" />

@@ -72,7 +72,7 @@ export function Header({ profile, onOpenMobileSidebar }: HeaderProps) {
   ];
 
   return (
-    <header className="flex h-16 items-center justify-between border-b border-border/80 bg-background/80 px-4 backdrop-blur-md md:px-6 supports-[backdrop-filter]:bg-background/65">
+    <header className="relative z-[90] flex h-16 items-center justify-between border-b border-border/45 bg-background/80 px-4 backdrop-blur-md md:px-6 supports-[backdrop-filter]:bg-background/65">
       <div className="flex items-center gap-4">
         <Button
           variant="ghost"
