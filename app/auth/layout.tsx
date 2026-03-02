@@ -42,13 +42,13 @@ export default function AuthLayout({
   };
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-background px-4 py-6 md:py-10">
+    <div className="relative h-screen overflow-hidden bg-background px-4 py-6 md:py-10">
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute -top-24 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full bg-primary/10 blur-3xl" />
         <div className="absolute bottom-0 right-0 h-72 w-72 rounded-full bg-secondary blur-3xl" />
       </div>
 
-      <div className="relative mx-auto flex min-h-[calc(100vh-3rem)] w-full max-w-5xl items-center justify-center">
+      <div className="relative mx-auto flex h-full w-full max-w-5xl items-center justify-center">
         <div className="grid w-full gap-6 lg:grid-cols-2">
           <section className="hidden h-full min-h-[460px] rounded-3xl border border-border/80 bg-card p-10 shadow-xl lg:flex lg:flex-col lg:justify-between">
             <div>
